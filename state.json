@@ -1,6 +1,7 @@
 {
   "San Jose Sharks|Premier": {
-    "status": "NOT_SEEN"
+    "status": "NOTIFIED",
+    "last_notified": "2026-12-10T02:13:28.492867+00:00"
   },
   "San Jose Sharks|Authentic": {
     "status": "NOT_SEEN"
