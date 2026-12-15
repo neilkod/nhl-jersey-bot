@@ -5,5 +5,9 @@
   },
   "San Jose Sharks|Authentic": {
     "status": "NOT_SEEN"
+  },
+  "San Jose Sharks|Specialty": {
+    "status": "NOTIFIED",
+    "last_notified": "2026-12-15T09:21:48.233607+00:00"
   }
 }
