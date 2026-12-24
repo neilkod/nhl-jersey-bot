@@ -7,6 +7,7 @@
     "status": "NOT_SEEN"
   },
   "San Jose Sharks|Specialty": {
-    "status": "NOT_SEEN"
+    "status": "NOTIFIED",
+    "last_notified": "2026-12-24T18:13:42.612971+00:00"
   }
 }
